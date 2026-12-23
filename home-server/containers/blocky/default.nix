@@ -57,7 +57,7 @@ in
     };
 
     virtualisation.oci-containers.containers."blocky" = {
-      image = "spx01/blocky:v0.35.0@sha256:4f165b63db0d76c96ecc47c7a8f57caeedc003a912bdce29abb0e283ce02e16b";
+      image = "spx01/blocky:v0.39.0@sha256:2cf3aef8dded3d5d834685641ed87858abdca5057d54e138a397a67897bfbdd2";
       volumes = [
         "${./blocky-base.yml}:/app/config.d/00-base.yml:ro"
         "${config.sops.templates."blocky-mapping.yml".path}:/app/config.d/10-mapping.yml:ro"
